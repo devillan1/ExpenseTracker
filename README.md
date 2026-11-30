@@ -1,2 +1,8 @@
-# ExpenseTracker
-Java desktop application for tracking expenses and analyzing monthly spending.
+ExpenseTracker/
+│
+├── Main.java
+├── Expense.java
+├── ExpenseManager.java
+├── ExpenseTrackerGUI.java
+├── README.md
+└── .gitignore
