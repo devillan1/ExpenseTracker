@@ -1,0 +1,13 @@
+
+# Compiled Java files
+*.class
+
+# Personal expense data
+expenses.csv
+
+# IDE settings
+.idea/
+.vscode/
+
+# Build output
+out/
